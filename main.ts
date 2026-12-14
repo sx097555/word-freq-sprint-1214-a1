@@ -4,7 +4,7 @@
 // whitespace) and writes the 10 most frequent words to /output/<id>.out,
 // ordered by count descending, then lexicographically ascending.
 //
-// Approach (chosen by benchmarking three candidates; see README):
+// Approach (benchmarked against three candidates; see README):
 //  - One readFileSync of the whole input, then a single byte scan.
 //    Input is guaranteed to be a-z plus whitespace, so "byte > 32"
 //    is exactly "is a letter".
